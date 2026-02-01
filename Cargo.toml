@@ -1,0 +1,15 @@
+[package]
+name = "Check_Folder"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "check_file_age"
+path = "src/main.rs"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+
+[dependencies]
